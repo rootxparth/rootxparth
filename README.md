@@ -55,8 +55,6 @@ Incident Response        →  Log analysis, IOC identification, triage
 - Great Learning — Introduction to Computer Networks  
 - Great Learning — Introduction to Python
 
-*In progress: Google Cybersecurity Certificate | TryHackMe SOC Level 1*
-
 ---
 
 ## Connect
