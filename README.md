@@ -2,7 +2,6 @@
 
 SOC-focused security trainee building hands-on expertise in detection engineering, SIEM monitoring, and network traffic analysis. Documenting real lab work — not just certifications.
 
-Completed: **TryHackMe SOC Level 1 path**  
 Open to: **SOC Analyst Trainee / Cybersecurity Intern roles**
 
 ---
@@ -22,11 +21,9 @@ Incident Response        →  Log analysis, IOC identification, triage
 
 | Project | Tools | What I Did |
 |--------|-------|------------|
-| [HTTP Plaintext Credential Exposure](https://github.com/Parth0s/HTTP-Plaintext-Credential-Exposure-Lab) | Wireshark, Flask, Kali | Intercepted cleartext credentials over HTTP, documented blue team detection methods |
-| [Wazuh SIEM — Brute Force Detection](https://github.com/Parth0s/Wazuh-SIEM-Lab) | Wazuh, Linux | Configured SIEM rules to detect and alert on SSH brute force attempts |
-| [File Integrity Monitoring Lab](https://github.com/Parth0s/Wazuh-SIEM-Lab) | Wazuh, Windows | Deployed FIM on Windows endpoint, triggered and analyzed unauthorized file change alerts |
-| [Privilege Escalation Detection](https://github.com/Parth0s/Wazuh-SIEM-Lab) | Wazuh, Linux | Detected root privilege commands via SIEM correlation rules |
-| [Exploitation & Detection Lab](https://github.com/Parth0s/Vulnerability-Exploitation-Detection-Lab) | Metasploit, Wazuh | Simulated exploitation and documented corresponding SIEM alerts — purple team approach |
+| [HTTP Plaintext Credential Exposure](https://github.com/rootxparth/HTTP-Plaintext-Credential-Exposure-Lab) | Wireshark, Flask, Kali | Intercepted cleartext credentials over HTTP, documented blue team detection methods |
+| [Wazuh SIEM — Brute Force Detection](https://github.com/rootxparth/Wazuh-SIEM-Lab) | Wazuh, Linux | Configured SIEM rules to detect and alert on SSH brute force attempts |
+| [File Integrity Monitoring Lab](https://github.com/rootxparth/Wazuh-SIEM-Lab) | Wazuh, Windows | Deployed FIM on Windows endpoint, triggered and analyzed unauthorized file change alerts |
 
 ---
 
